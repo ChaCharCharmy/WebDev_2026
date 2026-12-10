@@ -1,0 +1,12 @@
+@font-face {
+    font-family: Dovahkiin;
+    src: url(Dovahkiin/Dovahkiin.otf) ;
+}
+
+body{
+    font-family: Dovahkiin, sans-serif;
+}
+
+.symbol{
+    font-family: sans-serif;
+}
